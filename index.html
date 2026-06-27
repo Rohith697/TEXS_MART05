@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texsmart | Premium Family & Home Lifestyle Store</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <p>✨ Free Shipping on Orders Over $75 | Use Code: <strong>TEXSMART20</strong> for 20% Off</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="#" class="brand-logo" id="logoLink">
+                <span class="logo-text">Tex<span>smart</span></span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="navbar" id="mainNavbar">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-target="all">Home</a></li>
+                    <li><a href="#products-showcase" class="nav-link" data-target="kids">Kids</a></li>
+                    <li><a href="#products-showcase" class="nav-link" data-target="home-decor">Home Decor</a></li>
+                    <li><a href="#products-showcase" class="nav-link" data-target="women">Women</a></li>
+                    <li><a href="#products-showcase" class="nav-link" data-target="men">Men</a></li>
+                </ul>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="header-actions">
+                <!-- Search Box -->
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+                    <button class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button class="action-btn theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Cart Button -->
+                <button class="action-btn cart-btn" id="cartOpenBtn" aria-label="View Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadgeCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">New Summer Collection 2026</span>
+                <h1 class="hero-title">Elevate Your Lifestyle & Living Space</h1>
+                <p class="hero-desc">Discover premium wear for kids, women, and men, along with aesthetic home decorations. Designed for comfort, styled for elegance.</p>
+                <div class="hero-actions-container">
+                    <a href="#products-showcase" class="btn btn-primary" data-scroll-target="all">Shop Collection</a>
+                    <a href="#products-showcase" class="btn btn-secondary" data-scroll-target="home-decor">Home Decor</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>15K+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.9★</h3>
+                    <p>Product Ratings</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Premium Quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Carousel/Tabs Section -->
+    <section class="filter-section" id="products-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Our Sections</h2>
+                <div class="section-underline"></div>
+                <p>Browse through our premium selection across four specialized catalog layers</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="tab-filters">
+                <button class="tab-btn active" data-category="all">
+                    <i class="fa-solid fa-border-all"></i> All Products
+                </button>
+                <button class="tab-btn" data-category="kids">
+                    <i class="fa-solid fa-child"></i> Kids Section
+                </button>
+                <button class="tab-btn" data-category="home-decor">
+                    <i class="fa-solid fa-couch"></i> Home Decor
+                </button>
+                <button class="tab-btn" data-category="women">
+                    <i class="fa-solid fa-person-dress"></i> Women's Wear
+                </button>
+                <button class="tab-btn" data-category="men">
+                    <i class="fa-solid fa-person"></i> Men's Premium
+                </button>
+            </div>
+
+            <!-- Sorting & Search Stats Bar -->
+            <div class="catalog-meta-bar">
+                <div class="meta-left">
+                    <span id="resultsCount">Showing 16 products</span>
+                </div>
+                <div class="meta-right">
+                    <label for="priceSort">Sort by:</label>
+                    <select id="priceSort" class="sort-select">
+                        <option value="default">Default Features</option>
+                        <option value="low-to-high">Price: Low to High</option>
+                        <option value="high-to-low">Price: High to Low</option>
+                        <option value="popular">Popularity / Stars</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="benefits-section">
+        <div class="container benefits-grid">
+            <div class="benefit-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Express Delivery</h3>
+                <p>Free standard shipping on orders above $75. Tracked delivery straight to your doorstep.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-arrows-rotate"></i></div>
+                <h3>Easy 30-Day Returns</h3>
+                <p>Not satisfied? Return your product within 30 days hassle-free, no questions asked.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Secure Transactions</h3>
+                <p>Fully secure payment gateway featuring advanced encryption protocols.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-headset"></i></div>
+                <h3>24/7 Dedicated Help</h3>
+                <p>Have questions? Connect with our dedicated lifestyle advisors anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Drawer (Saves state, interactive sidebar) -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Shopping Bag (<span id="cartCountTitle">0</span>)</h2>
+                <button class="close-cart-btn" id="cartCloseBtn" aria-label="Close Cart">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Dynamic Cart Items Container -->
+            <div class="cart-items" id="cartItemsContainer">
+                <!-- If empty, JS shows a special empty message -->
+            </div>
+
+            <div class="cart-footer">
+                <div class="promo-box">
+                    <input type="text" id="promoInput" placeholder="Promo Code" class="promo-input">
+                    <button id="promoBtn" class="btn btn-secondary promo-btn">Apply</button>
+                </div>
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="cartShipping">FREE</span>
+                    </div>
+                    <div class="summary-row discount-row" id="discountRow" style="display: none;">
+                        <span>Discount (20%)</span>
+                        <span id="cartDiscount">-$0.00</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total Amount</span>
+                        <span id="cartTotal">$0.00</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal (Quick View) -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-wrapper">
+            <button class="close-modal-btn" id="modalCloseBtn" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-content-grid" id="modalContentGrid">
+                <!-- Loaded Dynamically by script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-col">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-text">Tex<span>smart</span></span>
+                </a>
+                <p class="footer-brand-desc">Offering a curated collection of fashion and home decorations. Express your individuality with our premium materials.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h3>Shop Categories</h3>
+                <ul>
+                    <li><a href="#products-showcase" class="footer-link-item" data-target="kids">Kids Collection</a></li>
+                    <li><a href="#products-showcase" class="footer-link-item" data-target="home-decor">Home & Living</a></li>
+                    <li><a href="#products-showcase" class="footer-link-item" data-target="women">Women's Fashion</a></li>
+                    <li><a href="#products-showcase" class="footer-link-item" data-target="men">Men's Premium</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h3>Our Company</h3>
+                <ul>
+                    <li><a href="#">About Texsmart</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Store Locations</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter-col">
+                <h3>Join Our Newsletter</h3>
+                <p>Subscribe to get updates on new arrivals, special sales, and styling tips.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Texsmart Store. All rights reserved. Created for premium lifestyle experiences.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
